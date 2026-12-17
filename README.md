@@ -61,13 +61,6 @@ quarto render Xenium_QC_Report.qmd --to typst \
   --output-dir /path/to/xenium/run_folder/QC_Report
 ```
 
-This writes `Xenium_Run_QC_Report.pdf` next to the `.qmd`. Move it into the
-run's `QC_Report` folder if you want it kept with the data:
-
-```bash
-mv Xenium_Run_QC_Report.pdf /path/to/xenium/run_folder/QC_Report/
-```
-
 `run_name` is printed at the top of the report and can be left out.
 
 ## Troubleshooting
