@@ -57,7 +57,8 @@ The run folder argument is optional; without it the script uses the
 quarto render Xenium_QC_Report.qmd --to typst \
   -P data_file:/path/to/xenium/run_folder/QC_Report/report_data.RData \
   -P run_name:<run_folder_name> \
-  --output Xenium_Run_QC_Report.pdf
+  --output Xenium_Run_QC_Report.pdf \
+  --output-dir /path/to/xenium/run_folder/QC_Report
 ```
 
 This writes `Xenium_Run_QC_Report.pdf` next to the `.qmd`. Move it into the
